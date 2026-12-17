@@ -1,0 +1,172 @@
+{
+  "id": "prokaryotic-cell-didactic",
+  "displayName": "Bacilo didático esquemático",
+  "profile": "Modelo didático genérico, sem atribuição a espécie, cepa ou classificação Gram.",
+  "scaleNote": "Representação ampliada e não proporcional. A parede e o envelope são simplificados; o modelo não representa um envelope Gram-positivo nem Gram-negativo específico.",
+  "variableTraitsNote": "Cápsula, plasmídeos, flagelo, fímbrias e pili são apresentados juntos como variantes para comparação, não como componentes universais ou de um único organismo.",
+  "structures": [
+    {
+      "id": "cell_capsule",
+      "name": "Cápsula",
+      "technicalName": "Glicocálice capsular (quando presente)",
+      "presence": "variável; exibida como variante didática",
+      "location": "Camada externa ao envelope celular",
+      "description": "Camada extracelular organizada que algumas bactérias formam ao redor da célula.",
+      "function": "Pode contribuir para proteção e adesão; os efeitos dependem da bactéria e do ambiente.",
+      "curiosity": "Nem toda bactéria possui cápsula; outras podem formar camadas extracelulares menos organizadas.",
+      "color": "#7a9cff",
+      "meshNames": ["cell_capsule", "capsule_shell"],
+      "sources": ["structure-ncbi"]
+    },
+    {
+      "id": "cell_wall",
+      "name": "Parede celular",
+      "technicalName": "Parede bacteriana com peptidoglicano (esquema simplificado)",
+      "presence": "presente no perfil didático de bactéria com parede; há exceções biológicas",
+      "location": "Externa à membrana plasmática",
+      "description": "Camada que ajuda a manter a forma e a integridade mecânica da bactéria.",
+      "function": "O peptidoglicano contribui para a resistência mecânica e ajuda a suportar a pressão osmótica interna.",
+      "curiosity": "A espessura e a organização da parede diferem entre grupos bacterianos; esta malha não representa uma espécie ou tipo Gram específico.",
+      "color": "#36c5cf",
+      "meshNames": ["cell_wall", "peptidoglycan_wall"],
+      "sources": ["glycobiology-ncbi", "structure-ncbi"]
+    },
+    {
+      "id": "plasma_membrane",
+      "name": "Membrana plasmática",
+      "technicalName": "Membrana citoplasmática",
+      "presence": "componente do perfil bacteriano",
+      "location": "Delimita o citoplasma, interna à parede celular neste perfil",
+      "description": "Barreira biológica que separa o citoplasma do ambiente externo.",
+      "function": "Participa da permeabilidade seletiva e de funções de transporte e metabolismo celular.",
+      "curiosity": "A aparência em camadas concêntricas é ampliada para a distinção visual e não está em escala molecular.",
+      "color": "#21d6a2",
+      "meshNames": ["plasma_membrane", "plasma_membrane_bilayer"],
+      "sources": ["structure-ncbi"]
+    },
+    {
+      "id": "cytoplasm",
+      "name": "Citoplasma",
+      "technicalName": "Citoplasma bacteriano",
+      "presence": "componente do perfil bacteriano",
+      "location": "Interior celular, delimitado pela membrana plasmática",
+      "description": "Meio aquoso interno onde ficam moléculas, ribossomos e outras estruturas celulares.",
+      "function": "Abriga muitos processos metabólicos e componentes da célula.",
+      "curiosity": "O citoplasma bacteriano não é dividido em organelas membranosas como o citoplasma de células eucarióticas típicas.",
+      "color": "#1a9d9a",
+      "meshNames": ["cytoplasm", "cytoplasm_volume"],
+      "sources": ["structure-ncbi"]
+    },
+    {
+      "id": "nucleoid",
+      "name": "Nucleoide",
+      "technicalName": "Região do nucleoide",
+      "presence": "região do perfil bacteriano",
+      "location": "No citoplasma",
+      "description": "Região onde o cromossomo bacteriano se organiza; não é envolvida por membrana nuclear.",
+      "function": "Concentra o material genético cromossômico e suas interações com a maquinaria celular.",
+      "curiosity": "As partículas luminosas desta representação indicam uma região difusa; não são uma membrana ou um núcleo delimitado.",
+      "color": "#c47bff",
+      "meshNames": ["nucleoid", "nucleoid_region_particles"],
+      "sources": ["structure-ncbi", "genetics-ncbi"]
+    },
+    {
+      "id": "chromosomal_dna",
+      "name": "DNA cromossômico",
+      "technicalName": "Cromossomo bacteriano (representação esquemática)",
+      "presence": "material genético cromossômico do perfil",
+      "location": "Organizado no nucleoide, sem membrana ao redor do nucleoide",
+      "description": "Filamento de DNA representado em forma compactada e superenovelada para caber no modelo.",
+      "function": "Contém informação genética cromossômica usada na manutenção e reprodução celular.",
+      "curiosity": "O filamento é ampliado e estilizado; não representa a estrutura atômica da dupla hélice nem uma escala real.",
+      "color": "#ed70ca",
+      "meshNames": ["chromosomal_dna", "chromosomal_dna_strand_a", "chromosomal_dna_strand_b"],
+      "sources": ["genetics-ncbi"]
+    },
+    {
+      "id": "ribosomes",
+      "name": "Ribossomos",
+      "technicalName": "Ribossomos bacterianos 70S (esquema)",
+      "presence": "componente do perfil bacteriano",
+      "location": "Distribuídos no citoplasma",
+      "description": "Complexos de RNA ribossômico e proteínas, aqui representados por partículas ampliadas.",
+      "function": "Participam da tradução e da síntese de proteínas.",
+      "curiosity": "A quantidade e o posicionamento no modelo servem à visualização; não representam densidade ou distribuição quantitativa exatas.",
+      "color": "#ffc26c",
+      "meshNames": ["ribosomes", "ribosome_01"],
+      "sources": ["structure-ncbi", "genetics-ncbi"]
+    },
+    {
+      "id": "plasmids",
+      "name": "Plasmídeos",
+      "technicalName": "DNA plasmidial extracromossômico",
+      "presence": "variável entre bactérias e cepas; exibido como variante didática",
+      "location": "No citoplasma, separado visualmente do cromossomo principal",
+      "description": "Moléculas de DNA que replicam como unidades separadas do cromossomo em bactérias que as possuem.",
+      "function": "Podem carregar genes adicionais, mas a presença e o conteúdo variam entre linhagens.",
+      "curiosity": "Algumas cepas bacterianas têm o cromossomo como único replicon; portanto, plasmídeos não são universais.",
+      "color": "#f08385",
+      "meshNames": ["plasmids", "plasmid_circular_dna_1"],
+      "sources": ["genetics-ncbi"]
+    },
+    {
+      "id": "flagellum",
+      "name": "Flagelo",
+      "technicalName": "Flagelo bacteriano (base, gancho e filamento esquemáticos)",
+      "presence": "variável; exibido como variante didática",
+      "location": "Apêndice ancorado no envelope celular, quando presente",
+      "description": "Apêndice filamentoso formado por partes com papéis estruturais distintos.",
+      "function": "Em muitas bactérias flageladas, a rotação do motor basal contribui para a locomoção.",
+      "curiosity": "O flagelo bacteriano difere do flagelo eucariótico; sua presença e disposição variam entre espécies.",
+      "color": "#65c9ff",
+      "meshNames": ["flagellum", "flagellar_basal_body", "flagellar_hook", "flagellar_filament"],
+      "sources": ["structure-ncbi"]
+    },
+    {
+      "id": "fimbriae",
+      "name": "Fímbrias",
+      "technicalName": "Fímbrias / apêndices curtos de adesão (esquema)",
+      "presence": "variável; exibida como variante didática",
+      "location": "Superfície celular",
+      "description": "Apêndices curtos e finos de superfície representados em quantidade esquemática.",
+      "function": "Em bactérias que as possuem, podem participar da adesão a superfícies ou células.",
+      "curiosity": "A terminologia pili/fímbrias varia na literatura e alguns apêndices têm funções especializadas.",
+      "color": "#f1b76c",
+      "meshNames": ["fimbriae", "fimbria_01"],
+      "sources": ["structure-ncbi"]
+    },
+    {
+      "id": "pili",
+      "name": "Pilus conjugativo",
+      "technicalName": "Pilus associado à conjugação (exemplo didático)",
+      "presence": "específico de determinados sistemas; não universal",
+      "location": "Apêndice de superfície em células que expressam o sistema correspondente",
+      "description": "Representação de um apêndice longo associado a um sistema de conjugação bacteriana.",
+      "function": "Em determinados sistemas, participa do contato e da transferência de DNA entre células; nem todo pilus realiza conjugação.",
+      "curiosity": "Um plasmídeo conjugativo pode codificar funções de transferência, mas plasmídeos e pili conjugativos não são características de todas as bactérias.",
+      "color": "#ca9cff",
+      "meshNames": ["pili", "conjugative_pilus_filament"],
+      "sources": ["genetics-ncbi", "structure-ncbi"]
+    }
+  ],
+  "references": [
+    {
+      "id": "structure-ncbi",
+      "title": "Structure — Medical Microbiology, NCBI Bookshelf",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK8477",
+      "supports": ["nucleoide sem membrana delimitante", "ribossomos bacterianos", "variabilidade de cápsulas e apêndices", "estrutura geral de flagelos e pili", "membrana e parede"]
+    },
+    {
+      "id": "genetics-ncbi",
+      "title": "Genetics — Medical Microbiology, NCBI Bookshelf",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK7908",
+      "supports": ["DNA cromossômico organizado no nucleoide", "variação de replicons entre cepas", "funções possíveis de plasmídeos", "pili em determinados sistemas conjugativos"]
+    },
+    {
+      "id": "glycobiology-ncbi",
+      "title": "Bacterial glycans and peptidoglycan — Essentials of Glycobiology, NCBI Bookshelf",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK1945",
+      "supports": ["função mecânica do peptidoglicano", "variação da parede entre grupos bacterianos", "diferenças de espessura e envelope"]
+    }
+  ]
+}

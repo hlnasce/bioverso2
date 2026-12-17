@@ -1,0 +1,18 @@
+{
+  "name": "bioverso-laboratorio",
+  "version": "0.8.4",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "teacher:dev": "node server/index.mjs",
+    "test:voz": "node tests/voice-interpreter.test.mjs && node tests/voice-recognition.test.mjs && node tests/voice-synthesis.test.mjs",
+    "test:gestos": "node tests/gesture-core.test.mjs",
+    "test:ar": "node tests/ar-session-service.test.mjs && node tests/ar-placement-core.test.mjs && node tests/ar-integration.test.mjs",
+    "test:scientific": "node tests/scientific-knowledge-base.test.mjs",
+    "test:teacher": "node tests/teacher-input.test.mjs && node tests/scientific-grounding.test.mjs && node tests/ollama-provider.test.mjs && node tests/pedagogical-engine.test.mjs && node tests/local-server.test.mjs && node tests/teacher-chat.test.mjs && node tests/teacher-multimodal.test.mjs",
+    "test": "npm run test:scientific && npm run test:teacher && npm run test:voz && npm run test:gestos && npm run test:ar"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

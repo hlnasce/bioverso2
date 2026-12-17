@@ -1,0 +1,15 @@
+export const VOICE_RESPONSES = Object.freeze({
+  welcome: 'Olá! O que você gostaria de explorar? Você pode dizer: mostre o DNA, explique os ribossomos, gire a célula, ou faça uma pergunta sobre a cápsula.',
+  unsupported: 'O reconhecimento de fala não está disponível neste navegador. Você ainda pode digitar um comando aqui; isso não ativa nem simula o microfone.',
+  permission: 'O navegador não autorizou o microfone. Ele continua desligado; reveja a permissão do site ou use a entrada digitada.',
+  privacy: 'O reconhecimento usa o serviço de fala disponível no navegador. O BIOVERSO não grava nem armazena o áudio; dependendo do navegador, a fala pode ser processada por um serviço externo.',
+  unknown: 'Não entendi o pedido. Tente uma das sugestões ao lado ou digite seu comando.',
+  uncertain: 'A transcrição pode estar incorreta. Diga confirmar para executar ou cancelar para não alterar o modelo.',
+  noTarget: 'Qual estrutura você quer explorar? Diga, por exemplo, ribossomos, nucleoide ou membrana plasmática.',
+  missingAction: 'Entendi a estrutura, mas não a ação. Você pode pedir para mostrar, explicar, isolar ou separar uma estrutura.',
+  gestureBusy: 'Aguarde um instante até terminar o gesto com as mãos; ainda não alterei o modelo.',
+  didacticSeparation: 'A estrutura foi separada visualmente para estudo. Isso não representa um processo celular natural.',
+  noSpeech: 'Não detectei fala. Fale novamente ou use a entrada digitada.',
+  network: 'O serviço de reconhecimento informou uma falha de rede. A entrada digitada continua disponível.',
+  discoveryNotEvaluated: 'O roteiro usa respostas preparadas e não avalia respostas abertas. Essa avaliação fica para uma fase futura.',
+});

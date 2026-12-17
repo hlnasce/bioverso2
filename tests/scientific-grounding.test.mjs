@@ -1,0 +1,13 @@
+import assert from 'node:assert/strict';
+import { readFile } from 'node:fs/promises';
+import { buildTeacherInstructions, selectGroundedItems } from '../server/scientific-grounding.mjs';
+const base = JSON.parse(await readFile(new URL('../assets/scientific-knowledge-base.json', import.meta.url), 'utf8'));
+const selected = selectGroundedItems(base, 'Onde fica a mitocôndria da bactéria?', 'plasma_membrane');
+assert.ok(selected.entries.some(({ item }) => item.id === 'prokaryote-no-mitochondria'));
+assert.ok(selected.references.some(({ id }) => id === 'nih-curriculum-bacteria'));
+const built = buildTeacherInstructions({ knowledgeBase: base, mode: 'investigacao', level: 'descoberta', context: { labId: 'prokaryotic-cell', selectedStructureId: 'nucleoid', recentActions: [], arActive: false }, message: 'O nucleoide é um núcleo?' });
+assert.match(built.instructions, /português brasileiro/);
+assert.match(built.instructions, /Não invente estruturas/);
+assert.match(built.instructions, /revisão especializada humana ainda está pendente/);
+assert.ok(built.referenceIds.length > 0);
+console.log('Seleção de evidências aprovada; contexto da base e limites de incerteza incluídos nas instruções.');

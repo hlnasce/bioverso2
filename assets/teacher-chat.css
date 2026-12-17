@@ -1,0 +1,52 @@
+#professor{grid-template-columns:1fr}
+#professor .teacher-preview{display:none}
+.teacher-chat-section{padding:0 0 clamp(72px,9vw,132px)}
+.teacher-chat-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:28px;margin-bottom:26px}
+.teacher-chat-heading h2{font:500 clamp(2rem,4vw,3.5rem)/1.05 var(--font-display);letter-spacing:-.055em;margin:14px 0}
+.teacher-chat-heading h2 em{color:var(--green);font-style:normal}
+.teacher-chat-heading p{max-width:660px;color:var(--muted);line-height:1.7;margin:0}
+.teacher-chat-status{display:flex;align-items:center;gap:9px;max-width:320px;padding:10px 13px;border:1px solid var(--line);border-radius:999px;color:var(--muted);font-size:11px;line-height:1.4}
+.teacher-chat-status i{width:8px;height:8px;flex:none;border-radius:50%;background:var(--quiet)}
+.teacher-chat-status[data-state="on"] i{background:var(--green);box-shadow:0 0 12px rgba(33,214,162,.45)}
+.teacher-chat-status[data-state="warn"] i{background:var(--amber)}
+.teacher-chat-status[data-state="off"] i{background:var(--coral)}
+.teacher-chat-card{border:1px solid var(--line-strong);border-radius:18px;background:linear-gradient(145deg,rgba(13,30,48,.98),rgba(7,19,33,.98));box-shadow:0 24px 70px rgba(0,0,0,.2);overflow:hidden}
+.teacher-chat-toolbar{min-height:70px;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 20px;border-bottom:1px solid var(--line)}
+.teacher-chat-toolbar>div{display:flex;align-items:center;gap:12px}
+.teacher-chat-avatar,.chat-welcome-mark{display:grid;place-items:center;width:38px;height:38px;border:1px solid rgba(33,214,162,.35);border-radius:12px;color:var(--green);background:rgba(33,214,162,.08);font-size:19px}
+.teacher-chat-toolbar b,.teacher-chat-toolbar small{display:block}
+.teacher-chat-toolbar b{font-size:13px;color:var(--ink)}
+.teacher-chat-toolbar small{margin-top:4px;color:var(--quiet);font-size:10px}
+.teacher-chat-clear{border:1px solid var(--line);border-radius:8px;padding:8px 11px;background:transparent;color:var(--muted);font:inherit;font-size:11px;cursor:pointer}
+.teacher-chat-clear:hover:not(:disabled){border-color:var(--line-strong);color:var(--ink)}
+.teacher-chat-clear:disabled{opacity:.5;cursor:not-allowed}
+.teacher-chat-notice{margin:16px 18px 0;padding:11px 13px;border-left:2px solid var(--amber);background:rgba(244,184,96,.07);color:var(--muted);font-size:11px;line-height:1.6}
+.teacher-chat-notice strong{color:#f5c778}
+.teacher-chat-context{margin:14px 18px 0;padding:10px 12px;border:1px solid rgba(50,197,232,.2);border-radius:9px;background:rgba(50,197,232,.045);color:#b8dbe4;font-size:11px;line-height:1.55}.teacher-chat-options{display:flex;gap:12px;padding:12px 18px 4px}
+.teacher-chat-options label{display:grid;gap:6px;color:var(--quiet);font-size:10px;text-transform:uppercase;letter-spacing:.08em}
+.teacher-chat-options select{min-width:190px;border:1px solid var(--line);border-radius:8px;background:#091929;color:var(--ink);padding:9px 32px 9px 11px;font:inherit;font-size:12px;text-transform:none;letter-spacing:normal}
+.teacher-chat-log{min-height:260px;max-height:480px;overflow:auto;padding:19px 18px 12px;scroll-behavior:smooth}
+.teacher-chat-welcome{display:flex;align-items:flex-start;gap:12px;max-width:760px;padding:10px 2px 16px}
+.teacher-chat-welcome[hidden]{display:none!important}
+.teacher-chat-welcome b{display:block;margin:2px 0 7px;color:var(--ink);font-size:14px}
+.teacher-chat-welcome p{margin:0;color:var(--muted);font-size:13px;line-height:1.65}
+.chat-suggestions{display:flex;flex-wrap:wrap;gap:8px;margin-top:13px}
+.chat-suggestions button{border:1px solid rgba(50,197,232,.25);border-radius:999px;background:rgba(50,197,232,.05);color:#bfeaf3;padding:7px 10px;font:inherit;font-size:11px;cursor:pointer}
+.chat-suggestions button:hover{background:rgba(50,197,232,.12)}
+.teacher-chat-message{max-width:82%;margin:13px 0;padding:12px 14px;border:1px solid var(--line);border-radius:13px;background:rgba(20,42,61,.65)}
+.teacher-chat-message-user{margin-left:auto;border-color:rgba(50,197,232,.24);background:rgba(50,197,232,.07)}
+.teacher-chat-message-label{display:block;color:var(--quiet);font:600 9px/1.4 var(--font-mono);letter-spacing:.08em}
+.teacher-chat-message-assistant .teacher-chat-message-label{color:var(--green)}
+.teacher-chat-message p{white-space:pre-wrap;margin:7px 0 0;color:var(--ink);font-size:13px;line-height:1.7;overflow-wrap:anywhere}
+.teacher-chat-live{min-height:22px;padding:0 20px 7px;color:#b8cbd7;font-size:11px}
+.teacher-chat-form{display:grid;grid-template-columns:1fr auto;gap:10px;padding:13px 18px 8px;border-top:1px solid var(--line)}
+.teacher-chat-form textarea{min-height:54px;max-height:140px;resize:vertical;border:1px solid var(--line-strong);border-radius:11px;padding:12px 13px;background:#071321;color:var(--ink);font:inherit;font-size:13px;line-height:1.5}
+.teacher-chat-form textarea::placeholder{color:var(--quiet)}
+.teacher-chat-form textarea:focus,.teacher-chat-options select:focus-visible,.teacher-chat-form button:focus-visible,.teacher-chat-clear:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
+.teacher-chat-form button{align-self:stretch;min-width:100px;border:0;border-radius:10px;background:var(--green);color:#05241d;font:600 12px var(--font-body);cursor:pointer}
+.teacher-chat-form button:disabled{opacity:.55;cursor:wait}
+.teacher-chat-form button span{font-size:16px;margin-left:4px}
+.teacher-chat-form small{grid-column:1/-1;color:var(--quiet);font-size:10px}
+.teacher-chat-footnote{margin:0;padding:0 18px 17px;color:var(--quiet);font-size:10px;line-height:1.6}
+@media(max-width:700px){.teacher-chat-heading{align-items:flex-start;flex-direction:column}.teacher-chat-status{max-width:none}.teacher-chat-options{flex-direction:column}.teacher-chat-options select{width:100%}.teacher-chat-message{max-width:95%}.teacher-chat-log{min-height:240px;padding-inline:13px}.teacher-chat-form{grid-template-columns:1fr}.teacher-chat-form button{min-height:44px}.teacher-chat-toolbar{padding-inline:13px}.teacher-chat-notice{margin-inline:13px}}
+.teacher-chat-modality{display:flex;align-items:center;gap:11px;padding:11px 18px 2px}.teacher-chat-voice-toggle{flex:none;border:1px solid rgba(33,214,162,.34);border-radius:9px;padding:9px 12px;background:rgba(33,214,162,.08);color:var(--green);font:600 11px var(--font-body);cursor:pointer}.teacher-chat-voice-toggle:hover{background:rgba(33,214,162,.14)}.teacher-chat-voice-toggle[aria-pressed="true"]{border-color:rgba(244,184,96,.5);background:rgba(244,184,96,.08);color:#f5c778}.teacher-chat-voice-toggle:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}.teacher-chat-modality span{color:var(--quiet);font-size:10px;line-height:1.5}@media(max-width:700px){.teacher-chat-modality{align-items:flex-start;flex-direction:column;padding-inline:13px}.teacher-chat-voice-toggle{min-height:42px}}@media(prefers-reduced-motion:reduce){.teacher-chat-log{scroll-behavior:auto}}

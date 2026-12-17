@@ -1,0 +1,655 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "bioverso-scientific-knowledge-base",
+  "locale": "pt-BR",
+  "metadata": {
+    "createdFor": "BIOVERSO Fase 8 — Etapa B",
+    "evidenceStatus": "organizada e conferida documentalmente com as fontes listadas",
+    "humanSpecialistReview": "pending",
+    "reviewWarning": "Não apresentar como revisão científica especializada concluída; revisão humana permanece pendente.",
+    "sourceCatalog": "assets/prokaryotic-cell.json",
+    "checkedOn": "2026-12-15"
+  },
+  "scope": {
+    "modelProfile": "Bacilo didático esquemático",
+    "modelCaveat": "Modelo didático genérico, sem atribuição a espécie, cepa ou classificação Gram. Representação ampliada e não proporcional. A parede e o envelope são simplificados; o modelo não representa um envelope Gram-positivo nem Gram-negativo específico. Cápsula, plasmídeos, flagelo, fímbrias e pili são apresentados juntos como variantes para comparação, não como componentes universais ou de um único organismo.",
+    "audience": "Estudantes; ajustar vocabulário ao nível escolhido, sem presumir domínio por uma única resposta.",
+    "outOfScope": [
+      "diagnóstico médico",
+      "identificação de espécie a partir do modelo",
+      "atribuição de características universais a todas as bactérias"
+    ]
+  },
+  "principles": [
+    "Separar fato geral de traço variável e indicar contexto.",
+    "Diferenciar modelo esquemático de organismo real e declarar simplificações.",
+    "Vincular afirmações a referências; declarar incerteza se a fonte não cobrir a pergunta.",
+    "Não inferir escala, espécie ou tipo Gram a partir da cena.",
+    "Não afirmar que bactérias possuem mitocôndrias.",
+    "Não universalizar cápsula, plasmídeos, flagelos, fímbrias ou pili."
+  ],
+  "references": [
+    {
+      "id": "structure-ncbi",
+      "title": "Structure — Medical Microbiology (4th ed.), Chapter 2",
+      "publisher": "NCBI Bookshelf / National Library of Medicine",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK8477/",
+      "checkedOn": "2026-12-15",
+      "supports": [
+        "organização geral; nucleoide sem membrana; ribossomos; membrana e funções; diversidade de paredes, cápsulas e apêndices"
+      ],
+      "limits": "Referência geral; não substitui revisão especializada do modelo nem cobre toda diversidade bacteriana."
+    },
+    {
+      "id": "genetics-ncbi",
+      "title": "Genetics — Medical Microbiology (4th ed.), Chapter 5",
+      "publisher": "NCBI Bookshelf / National Library of Medicine",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK7908/",
+      "checkedOn": "2026-12-15",
+      "supports": [
+        "DNA cromossômico e nucleoide; replicons; variação de plasmídeos; conjugação em sistemas específicos"
+      ],
+      "limits": "Exemplos e mecanismos dependem de espécies e sistemas; não generalizar plasmídeos ou conjugação."
+    },
+    {
+      "id": "glycobiology-ncbi",
+      "title": "Essentials of Glycobiology — conteúdo sobre glicanos bacterianos e peptidoglicano",
+      "publisher": "NCBI Bookshelf / National Library of Medicine",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK1945/",
+      "checkedOn": "2026-12-15",
+      "supports": [
+        "peptidoglicano, variação da parede e cápsula"
+      ],
+      "limits": "Composição e organização do envelope variam; o modelo não representa um tipo Gram específico."
+    },
+    {
+      "id": "nih-curriculum-bacteria",
+      "title": "Understanding Emerging and Re-emerging Infectious Diseases — seção Bacteria",
+      "publisher": "NIH Curriculum Supplement Series / NCBI Bookshelf",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK20370/",
+      "checkedOn": "2026-12-15",
+      "supports": [
+        "bactérias procariontes sem organelas membranosas como mitocôndrias; diversidade bacteriana"
+      ],
+      "limits": "Usado para afirmações gerais sobre procariontes e diversidade."
+    },
+    {
+      "id": "molecular-biology-energy",
+      "title": "Electron-Transport Chains and Their Proton Pumps — seção sobre bactérias",
+      "publisher": "Molecular Biology of the Cell / NCBI Bookshelf",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK26904/",
+      "checkedOn": "2026-12-15",
+      "supports": [
+        "conversão de energia na membrana plasmática; diversidade entre respiração e fermentação"
+      ],
+      "limits": "Metabolismo é diverso; não atribuir um único modo a todas as bactérias."
+    }
+  ],
+  "structures": [
+    {
+      "id": "cell_capsule",
+      "catalogId": "cell_capsule",
+      "name": "Cápsula",
+      "teaching": {
+        "discovery": "Algumas bactérias formam uma cápsula externa; ela não é universal.",
+        "investigation": "Que vantagem uma camada externa poderia oferecer em certo ambiente? Compare proteção e adesão sem presumir que toda cápsula tenha o mesmo efeito.",
+        "advanced": "Cápsulas e camadas extracelulares variam; podem favorecer adesão, biofilme ou evasão imune em certos contextos."
+      },
+      "misconceptions": [
+        "Toda bactéria tem cápsula.",
+        "A cápsula sempre tem a mesma função."
+      ],
+      "investigativeQuestions": [
+        "Que evidência mostra que a cápsula é externa?",
+        "A ausência de cápsula impede uma célula de ser bactéria?"
+      ],
+      "referenceIds": [
+        "structure-ncbi",
+        "glycobiology-ncbi"
+      ]
+    },
+    {
+      "id": "cell_wall",
+      "catalogId": "cell_wall",
+      "name": "Parede celular",
+      "teaching": {
+        "discovery": "A parede fica fora da membrana neste perfil e contribui para suporte.",
+        "investigation": "Como parede e membrana diferem em posição e função? Há bactérias sem peptidoglicano.",
+        "advanced": "Peptidoglicano contribui para forma e resistência mecânica; arquitetura e espessura variam entre grupos."
+      },
+      "misconceptions": [
+        "Parede e membrana são a mesma camada.",
+        "Todas as bactérias têm parede idêntica."
+      ],
+      "investigativeQuestions": [
+        "O que muda ao observar parede e membrana?",
+        "O que o modelo simplifica sobre envelopes bacterianos?"
+      ],
+      "referenceIds": [
+        "structure-ncbi",
+        "glycobiology-ncbi"
+      ]
+    },
+    {
+      "id": "plasma_membrane",
+      "catalogId": "plasma_membrane",
+      "name": "Membrana plasmática",
+      "teaching": {
+        "discovery": "A membrana plasmática delimita o interior e controla trocas.",
+        "investigation": "Além do transporte, que funções celulares podem depender da membrana bacteriana?",
+        "advanced": "Em bactérias a membrana pode abrigar transporte, biossíntese e transdução de energia; detalhes metabólicos variam."
+      },
+      "misconceptions": [
+        "Membrana e parede são a mesma coisa.",
+        "Bactérias precisam de mitocôndrias para funções energéticas."
+      ],
+      "investigativeQuestions": [
+        "Por que a membrana importa quando há parede?",
+        "Como uma bactéria sem mitocôndria pode realizar funções energéticas?"
+      ],
+      "referenceIds": [
+        "structure-ncbi",
+        "nih-curriculum-bacteria",
+        "molecular-biology-energy"
+      ]
+    },
+    {
+      "id": "cytoplasm",
+      "catalogId": "cytoplasm",
+      "name": "Citoplasma",
+      "teaching": {
+        "discovery": "O citoplasma é o meio interno onde ficam ribossomos e nucleoide.",
+        "investigation": "Quais componentes do modelo ficam no citoplasma e quais estão na superfície?",
+        "advanced": "O citoplasma abriga componentes e reações celulares; bactérias não têm organelas membranosas típicas como mitocôndrias."
+      },
+      "misconceptions": [
+        "O citoplasma é vazio.",
+        "Toda função celular exige organela membranosa."
+      ],
+      "investigativeQuestions": [
+        "Que estruturas estão no citoplasma?",
+        "Como esse interior difere do de uma célula eucariótica típica?"
+      ],
+      "referenceIds": [
+        "structure-ncbi",
+        "nih-curriculum-bacteria"
+      ]
+    },
+    {
+      "id": "nucleoid",
+      "catalogId": "nucleoid",
+      "name": "Nucleoide",
+      "teaching": {
+        "discovery": "O nucleoide é uma região associada ao DNA; não é um núcleo com membrana.",
+        "investigation": "Compare nucleoide e núcleo eucariótico sem tratá-los como a mesma estrutura.",
+        "advanced": "O nucleoide organiza DNA sem envelope nuclear delimitante; a imagem do modelo não representa uma organela."
+      },
+      "misconceptions": [
+        "Nucleoide é sinônimo estrutural de núcleo membranoso.",
+        "O nucleoide é envolvido por membrana."
+      ],
+      "investigativeQuestions": [
+        "O que indica a ausência de uma camada envolvente?",
+        "Onde o material genético está em relação ao citoplasma?"
+      ],
+      "referenceIds": [
+        "structure-ncbi",
+        "genetics-ncbi"
+      ]
+    },
+    {
+      "id": "chromosomal_dna",
+      "catalogId": "chromosomal_dna",
+      "name": "DNA cromossômico",
+      "teaching": {
+        "discovery": "O DNA cromossômico contém informação genética e se associa à região do nucleoide.",
+        "investigation": "Compare o DNA cromossômico com plasmídeos; a forma desenhada é esquemática.",
+        "advanced": "A organização e forma do genoma variam; o desenho não prova escala real nem formato universal do cromossomo."
+      },
+      "misconceptions": [
+        "O DNA mostrado está em escala real.",
+        "Toda bactéria tem exatamente um cromossomo circular."
+      ],
+      "investigativeQuestions": [
+        "Qual parte representa DNA cromossômico?",
+        "O que a representação não permite concluir sobre forma ou escala?"
+      ],
+      "referenceIds": [
+        "structure-ncbi",
+        "genetics-ncbi"
+      ]
+    },
+    {
+      "id": "ribosomes",
+      "catalogId": "ribosomes",
+      "name": "Ribossomos",
+      "teaching": {
+        "discovery": "Ribossomos participam da produção de proteínas.",
+        "investigation": "Relacione ribossomos, RNA mensageiro e síntese proteica; as partículas não são quantitativas.",
+        "advanced": "Ribossomos bacterianos são complexos de RNA e proteínas e participam da tradução; o modelo não apresenta detalhes ou estequiometria."
+      },
+      "misconceptions": [
+        "Ribossomos armazenam o DNA.",
+        "A quantidade desenhada é real."
+      ],
+      "investigativeQuestions": [
+        "Qual o papel dos ribossomos na síntese proteica?",
+        "Por que foram ampliados no modelo?"
+      ],
+      "referenceIds": [
+        "structure-ncbi",
+        "nih-curriculum-bacteria"
+      ]
+    },
+    {
+      "id": "plasmids",
+      "catalogId": "plasmids",
+      "name": "Plasmídeos",
+      "teaching": {
+        "discovery": "Plasmídeos são DNA extracromossômico presente em algumas bactérias, não em todas.",
+        "investigation": "Plasmídeos replicam como unidades distintas; presença, conteúdo e transferência variam.",
+        "advanced": "Plasmídeos variam em forma e mecanismos; nem todo plasmídeo é conjugativo nem toda bactéria os possui."
+      },
+      "misconceptions": [
+        "Toda bactéria possui plasmídeos.",
+        "Todo plasmídeo transfere DNA por conjugação."
+      ],
+      "investigativeQuestions": [
+        "Que diferença do cromossomo o modelo destaca?",
+        "Que evidência seria necessária para chamar um plasmídeo de conjugativo?"
+      ],
+      "referenceIds": [
+        "genetics-ncbi"
+      ]
+    },
+    {
+      "id": "flagellum",
+      "catalogId": "flagellum",
+      "name": "Flagelo",
+      "teaching": {
+        "discovery": "Algumas bactérias têm flagelos; em muitas, eles contribuem para locomoção.",
+        "investigation": "Presença e disposição variam; flagelo bacteriano não é igual ao eucariótico.",
+        "advanced": "Em bactérias flageladas, rotação do motor pode contribuir para natação/quimiotaxia; não universalizar presença ou função."
+      },
+      "misconceptions": [
+        "Toda bactéria se move com flagelo.",
+        "Flagelos bacterianos e eucarióticos têm a mesma estrutura."
+      ],
+      "investigativeQuestions": [
+        "Que função pode ter o flagelo neste perfil?",
+        "O que não se pode concluir sobre todas as bactérias?"
+      ],
+      "referenceIds": [
+        "structure-ncbi"
+      ]
+    },
+    {
+      "id": "fimbriae",
+      "catalogId": "fimbriae",
+      "name": "Fímbrias",
+      "teaching": {
+        "discovery": "Fímbrias são apêndices curtos que podem ajudar na adesão em certas bactérias.",
+        "investigation": "A terminologia e funções variam; descreva o apêndice específico antes de atribuir função.",
+        "advanced": "Apêndices de superfície são funcionalmente diversos; adesão é uma possibilidade dependente do tipo e do organismo."
+      },
+      "misconceptions": [
+        "Todas as fímbrias têm a mesma função.",
+        "Fímbrias são universais."
+      ],
+      "investigativeQuestions": [
+        "Como diferem em comprimento do pilus desenhado?",
+        "Por que aparência sozinha não determina função?"
+      ],
+      "referenceIds": [
+        "structure-ncbi"
+      ]
+    },
+    {
+      "id": "pili",
+      "catalogId": "pili",
+      "name": "Pilus conjugativo",
+      "teaching": {
+        "discovery": "O pilus desenhado é um exemplo ligado a certos sistemas de conjugação; não é universal.",
+        "investigation": "Alguns pili participam de adesão ou transferência genética; nem todo pilus é conjugativo.",
+        "advanced": "Conjugação envolve contato e transferência em sistemas compatíveis; pilus e plasmídeo conjugativo são contextuais."
+      },
+      "misconceptions": [
+        "Todos os pili transferem DNA.",
+        "Conjugação é divisão celular."
+      ],
+      "investigativeQuestions": [
+        "O que indica que este exemplo é contextual?",
+        "Por que não generalizar a conjugação para todo pilus?"
+      ],
+      "referenceIds": [
+        "genetics-ncbi",
+        "structure-ncbi"
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "prokaryote-no-mitochondria",
+      "title": "Procariontes e ausência de mitocôndrias",
+      "summary": "Bactérias não possuem mitocôndrias; sistemas de energia podem envolver a membrana plasmática. Metabolismos variam.",
+      "levels": {
+        "discovery": "Bactérias não têm mitocôndrias; algumas funções energéticas ocorrem na membrana plasmática.",
+        "investigation": "Compare compartimentalização: transporte de elétrons pode ocorrer na membrana bacteriana sem mitocôndria.",
+        "advanced": "Em muitas bactérias, cadeias de transporte e transdução de energia estão na membrana plasmática; há diversidade entre respiração, fermentação e aceptores finais."
+      },
+      "misconceptions": [
+        "A bactéria tem uma mitocôndria escondida.",
+        "Todas respiram aerobicamente."
+      ],
+      "referenceIds": [
+        "nih-curriculum-bacteria",
+        "structure-ncbi",
+        "molecular-biology-energy"
+      ]
+    },
+    {
+      "id": "nucleoid-versus-nucleus",
+      "title": "Nucleoide não é núcleo",
+      "summary": "Região associada ao DNA procariótico sem envelope nuclear delimitante.",
+      "levels": {
+        "discovery": "O nucleoide não é um núcleo com membrana.",
+        "investigation": "Compare o envelope nuclear eucariótico com a região de nucleoide sem membrana.",
+        "advanced": "A organização cromossômica envolve compactação e interações, sem compartimento limitado por envelope nuclear."
+      },
+      "misconceptions": [
+        "Nucleoide é sinônimo estrutural de núcleo.",
+        "O nucleoide é organela membranosa."
+      ],
+      "referenceIds": [
+        "structure-ncbi",
+        "genetics-ncbi"
+      ]
+    },
+    {
+      "id": "membrane-wall-distinction",
+      "title": "Membrana plasmática e parede",
+      "summary": "Componentes distintos; composição e arquitetura da parede variam.",
+      "levels": {
+        "discovery": "Membrana e parede são diferentes; neste perfil a parede está externamente.",
+        "investigation": "Membrana participa de trocas; peptidoglicano dá suporte mecânico em muitos grupos.",
+        "advanced": "Não universalizar a envoltória didática: há bactérias sem peptidoglicano e envelopes distintos."
+      },
+      "misconceptions": [
+        "Parede e membrana são a mesma coisa.",
+        "Todas as paredes bacterianas são iguais."
+      ],
+      "referenceIds": [
+        "structure-ncbi",
+        "glycobiology-ncbi"
+      ]
+    },
+    {
+      "id": "protein-synthesis",
+      "title": "Síntese de proteínas",
+      "summary": "Ribossomos traduzem informação do RNA mensageiro em cadeia polipeptídica.",
+      "levels": {
+        "discovery": "Ribossomos ajudam a produzir proteínas.",
+        "investigation": "A informação genética pode ser expressa por RNA e traduzida nos ribossomos.",
+        "advanced": "Tradução envolve ribossomo, mRNA, tRNAs e fatores; o modelo não representa detalhes moleculares ou quantidade real."
+      },
+      "misconceptions": [
+        "Ribossomos guardam DNA.",
+        "A cena mostra número real de ribossomos."
+      ],
+      "referenceIds": [
+        "structure-ncbi",
+        "nih-curriculum-bacteria"
+      ]
+    },
+    {
+      "id": "chromosome-plasmid",
+      "title": "Cromossomo e plasmídeos",
+      "summary": "Plasmídeos são replicons extracromossômicos variáveis, presentes em algumas linhagens.",
+      "levels": {
+        "discovery": "O cromossomo é o DNA principal do perfil; plasmídeos são DNA adicional em algumas bactérias.",
+        "investigation": "Plasmídeos replicam como unidades distintas e podem carregar genes; presença e transferência variam.",
+        "advanced": "Replicons variam em forma e mecanismo; conjugação depende de sistemas compatíveis."
+      },
+      "misconceptions": [
+        "Todas as bactérias têm plasmídeos.",
+        "Todo plasmídeo é conjugativo."
+      ],
+      "referenceIds": [
+        "genetics-ncbi"
+      ]
+    },
+    {
+      "id": "conjugation",
+      "title": "Conjugação bacteriana",
+      "summary": "Em sistemas específicos, contato celular pode permitir transferência genética; não é divisão celular.",
+      "levels": {
+        "discovery": "Algumas bactérias passam DNA por contato; isso não é divisão em duas células.",
+        "investigation": "Ocorre com maquinário de transferência compatível; pode envolver plasmídeos conjugativos.",
+        "advanced": "A transferência depende do replicon e do sistema; receptor não se torna automaticamente idêntico ao doador."
+      },
+      "misconceptions": [
+        "Conjugação é divisão binária.",
+        "Qualquer pilus transfere qualquer DNA."
+      ],
+      "referenceIds": [
+        "genetics-ncbi",
+        "nih-curriculum-bacteria"
+      ]
+    },
+    {
+      "id": "bacterial-surface-structures",
+      "title": "Estruturas de superfície variáveis",
+      "summary": "Cápsulas, flagelos, fímbrias e pili não são universais e suas funções dependem do tipo e do organismo.",
+      "levels": {
+        "discovery": "Nem toda bactéria tem as mesmas estruturas externas.",
+        "investigation": "Compare exemplos e pergunte qual evidência sustenta a função atribuída.",
+        "advanced": "Presença, composição, distribuição e papel variam entre linhagens, ambientes e sistemas."
+      },
+      "misconceptions": [
+        "Toda bactéria se locomove.",
+        "Todos os apêndices têm a mesma função."
+      ],
+      "referenceIds": [
+        "structure-ncbi",
+        "glycobiology-ncbi",
+        "genetics-ncbi"
+      ]
+    },
+    {
+      "id": "didactic-model-limits",
+      "title": "Modelo didático não é espécie real",
+      "summary": "O bacilo reúne variantes para comparação; escala, geometria e coexistência não descrevem necessariamente organismo particular.",
+      "levels": {
+        "discovery": "A célula 3D é um modelo de estudo, não a foto de uma bactéria específica.",
+        "investigation": "Separe componentes gerais de variantes; dimensões são ampliadas e simplificadas.",
+        "advanced": "Abstrações gráficas não permitem inferir espécie, tipo Gram, abundância ou escala molecular."
+      },
+      "misconceptions": [
+        "Todas as estruturas da cena coexistem em toda bactéria.",
+        "O modelo define espécie ou tipo Gram."
+      ],
+      "referenceIds": [
+        "structure-ncbi",
+        "glycobiology-ncbi",
+        "genetics-ncbi"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "plasma_membrane",
+      "relation": "delimits",
+      "to": "cytoplasm",
+      "referenceIds": [
+        "structure-ncbi"
+      ]
+    },
+    {
+      "from": "cell_wall",
+      "relation": "outside_in_this_didactic_profile",
+      "to": "plasma_membrane",
+      "referenceIds": [
+        "structure-ncbi"
+      ]
+    },
+    {
+      "from": "nucleoid",
+      "relation": "associated_with",
+      "to": "chromosomal_dna",
+      "referenceIds": [
+        "structure-ncbi",
+        "genetics-ncbi"
+      ]
+    },
+    {
+      "from": "ribosomes",
+      "relation": "participate_in",
+      "to": "protein-synthesis",
+      "referenceIds": [
+        "structure-ncbi",
+        "nih-curriculum-bacteria"
+      ]
+    },
+    {
+      "from": "plasmids",
+      "relation": "may_transfer_in_specific_systems",
+      "to": "conjugation",
+      "referenceIds": [
+        "genetics-ncbi"
+      ]
+    },
+    {
+      "from": "plasma_membrane",
+      "relation": "hosts_energy_conversion_in_many_bacteria",
+      "to": "prokaryote-no-mitochondria",
+      "referenceIds": [
+        "structure-ncbi",
+        "molecular-biology-energy"
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "id": "faq-nucleoid",
+      "question": "O nucleoide é o núcleo da bactéria?",
+      "answer": "Não. É uma região associada ao DNA e não possui membrana nuclear delimitante.",
+      "knowledgeIds": [
+        "nucleoid-versus-nucleus"
+      ],
+      "referenceIds": [
+        "structure-ncbi"
+      ]
+    },
+    {
+      "id": "faq-mitochondria",
+      "question": "Onde fica a mitocôndria da bactéria?",
+      "answer": "Bactérias não possuem mitocôndrias; muitas funções de conversão de energia envolvem a membrana plasmática. Os metabolismos variam.",
+      "knowledgeIds": [
+        "prokaryote-no-mitochondria"
+      ],
+      "referenceIds": [
+        "nih-curriculum-bacteria",
+        "molecular-biology-energy"
+      ]
+    },
+    {
+      "id": "faq-all-structures",
+      "question": "Toda bactéria tem cápsula, flagelo, fímbrias e plasmídeos?",
+      "answer": "Não. Essas estruturas variam; o modelo as reúne como variantes comparativas.",
+      "knowledgeIds": [
+        "bacterial-surface-structures",
+        "didactic-model-limits",
+        "chromosome-plasmid"
+      ],
+      "referenceIds": [
+        "structure-ncbi",
+        "genetics-ncbi",
+        "glycobiology-ncbi"
+      ]
+    },
+    {
+      "id": "faq-wall-membrane",
+      "question": "Parede e membrana são a mesma estrutura?",
+      "answer": "Não. São componentes distintos; o modelo simplifica a envoltória e não representa tipo Gram específico.",
+      "knowledgeIds": [
+        "membrane-wall-distinction"
+      ],
+      "referenceIds": [
+        "structure-ncbi",
+        "glycobiology-ncbi"
+      ]
+    },
+    {
+      "id": "faq-conjugation",
+      "question": "Conjugação é divisão celular?",
+      "answer": "Não. Em certos sistemas, é transferência de material genético por contato; divisão celular é outro processo.",
+      "knowledgeIds": [
+        "conjugation"
+      ],
+      "referenceIds": [
+        "genetics-ncbi"
+      ]
+    }
+  ],
+  "investigativePrompts": [
+    {
+      "id": "prompt-capsule",
+      "actionId": "cell_capsule",
+      "question": "Que hipótese você formularia sobre uma camada externa e como a adesão poderia ser investigada?",
+      "limit": "Não afirmar função universal da cápsula.",
+      "referenceIds": [
+        "structure-ncbi",
+        "glycobiology-ncbi"
+      ]
+    },
+    {
+      "id": "prompt-ribosomes",
+      "actionId": "ribosomes",
+      "question": "Como os ribossomos se relacionam à síntese de proteínas?",
+      "limit": "Partículas não representam escala ou quantidade real.",
+      "referenceIds": [
+        "structure-ncbi",
+        "nih-curriculum-bacteria"
+      ]
+    },
+    {
+      "id": "prompt-nucleoid",
+      "actionId": "nucleoid",
+      "question": "O que distingue nucleoide de núcleo com envelope?",
+      "limit": "Não chamar nucleoide de núcleo membranoso.",
+      "referenceIds": [
+        "structure-ncbi",
+        "genetics-ncbi"
+      ]
+    },
+    {
+      "id": "prompt-flagellum",
+      "actionId": "flagellum",
+      "question": "Como flagelo pode contribuir para movimento em bactérias que o possuem?",
+      "limit": "Presença e função variam.",
+      "referenceIds": [
+        "structure-ncbi"
+      ]
+    },
+    {
+      "id": "prompt-envelope",
+      "actionId": "cell_wall",
+      "question": "Compare parede e membrana; quais simplificações impedem identificar um tipo Gram?",
+      "limit": "O modelo não representa um tipo Gram específico.",
+      "referenceIds": [
+        "structure-ncbi",
+        "glycobiology-ncbi"
+      ]
+    },
+    {
+      "id": "prompt-no-mitochondria",
+      "actionId": "plasma_membrane",
+      "question": "Como uma bactéria realiza conversão de energia sem mitocôndrias?",
+      "limit": "Não supor um único metabolismo.",
+      "referenceIds": [
+        "nih-curriculum-bacteria",
+        "molecular-biology-energy"
+      ]
+    }
+  ]
+}
